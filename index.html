@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f8e9f7">
+  <meta name="description" content="A little digital world made with friendship.">
+  <title>Rashi's Little World ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <main>
+    <section class="welcome-screen" id="welcomeScreen" aria-labelledby="welcomeTitle">
+      <div class="sparkle sparkle-one">✦</div>
+      <div class="sparkle sparkle-two">✧</div>
+      <div class="welcome-card">
+        <div class="tiny-label"><span></span> A LITTLE SURPRISE <span></span></div>
+        <div class="heart-mark" aria-hidden="true">♡</div>
+        <p class="eyebrow">A small corner of the internet, just for you</p>
+        <h1 id="welcomeTitle">Hey, Rashi!</h1>
+        <p class="intro">Someone made a tiny world filled with friendship, little memories and a whole lot of pink.</p>
+        <p class="question">Would you like to step inside?</p>
+        <div class="actions">
+          <button class="button button-primary" id="yesButton">Yes, let's go <span>♡</span></button>
+          <button class="button button-quiet" id="noButton">Maybe later</button>
+        </div>
+        <p class="response" id="response" aria-live="polite">No pressure. This little world will be here whenever you want.</p>
+        <p class="signature">From your bestie <span>♥</span></p>
+      </div>
+      <div class="bottom-note">MADE WITH FRIENDSHIP & A LITTLE MAGIC</div>
+    </section>
+
+    <section class="world-screen hidden" id="worldScreen" aria-labelledby="worldTitle">
+      <nav class="topbar"><a class="brand" href="#" aria-label="Rashi's Little World home">♡ Rashi's Little World</a><span class="nav-note">a little place to smile</span></nav>
+      <header class="hero">
+        <span class="hero-kicker">WELCOME TO YOUR LITTLE CORNER</span>
+        <h2 id="worldTitle">A world of <em>little things</em></h2>
+        <p>Because even ordinary days can hold lovely moments.</p>
+        <div class="hero-flower" aria-hidden="true">✿</div>
+      </header>
+      <div class="content-wrap">
+        <article class="note-card">
+          <div class="card-icon">💌</div>
+          <p class="card-kicker">A NOTE FOR YOU</p>
+          <h3>Just a little reminder</h3>
+          <p>Thank you for being a part of this chapter. Keep being yourself, keep chasing the things that make you happy, and never forget that you deserve kindness and good days.</p>
+          <span class="note-sign">— From your bestie ♡</span>
+        </article>
+        <section class="little-things">
+          <div class="section-heading"><span>✧</span><h3>Little things to remember</h3><span>✧</span></div>
+          <div class="tile-grid">
+            <div class="tile"><span>🌷</span><h4>Be you</h4><p>Your own kind of wonderful.</p></div>
+            <div class="tile"><span>☁️</span><h4>Take it easy</h4><p>One day at a time is enough.</p></div>
+            <div class="tile"><span>⭐</span><h4>Dream big</h4><p>There are lovely things ahead.</p></div>
+          </div>
+        </section>
+        <footer class="footer"><div class="footer-heart">♡</div><p>That's the little world for now.</p><strong>From your bestie ❤️</strong><small>Made with care, just for you.</small></footer>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
