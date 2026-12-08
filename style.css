@@ -111,3 +111,34 @@ h1 { font-size: clamp(2.8rem, 10vw, 4.5rem); line-height: 1.05; margin: 0; color
 .buddy-widget.dismissed .buddy-card, .buddy-widget.dismissed .buddy-toggle { display: none; }
 @keyframes buddy-pop { from { opacity: 0; transform: translateY(8px) scale(.97); } to { opacity: 1; transform: translateY(0) scale(1); } }
 @media (max-width: 620px) { .buddy-widget { right: 12px; bottom: 12px; width: min(310px, calc(100vw - 24px)); } }
+
+
+/* Extra corners: daily notes, playful games, music and moon surprise */
+.moon-surprise,.daily-corner,.play-corner,.music-corner { margin: 58px auto 25px; padding: 34px clamp(20px,5vw,42px); text-align:center; border:1px solid rgba(255,255,255,.94); border-radius:26px; background:rgba(255,255,255,.72); box-shadow:0 14px 42px rgba(108,83,139,.08); }
+.moon-surprise { max-width:760px; background:linear-gradient(135deg,rgba(255,246,251,.95),rgba(239,233,255,.9)); }
+.section-kicker,.daily-label { color:#a37cad; letter-spacing:.15em; font-size:.68rem; font-weight:700; text-transform:uppercase; }
+.moon-surprise h3 { max-width:600px; margin:13px auto 22px; color:#624d78; font-size:clamp(1.55rem,4vw,2.25rem); line-height:1.35; }
+.moon-answer { margin:22px 0 0; color:#c06d9d; font-family:"Playfair Display",serif; font-size:clamp(1.3rem,4vw,1.8rem); animation:fade .5s ease both; }
+.daily-corner { max-width:800px; background:linear-gradient(145deg,rgba(255,255,255,.92),rgba(250,233,246,.9)); }
+.daily-corner h4,.game-card h4,.music-placeholder h4 { margin:8px 0; color:#68517f; font-family:"Playfair Display",serif; font-size:1.35rem; }
+.daily-message { max-width:620px; min-height:52px; margin:12px auto; color:#796b88; font-size:1.08rem; line-height:1.8; }
+.daily-story { max-width:650px; margin:14px auto; padding:16px 18px; border-radius:16px; background:rgba(255,255,255,.72); color:#86758f; line-height:1.8; text-align:left; }
+.daily-actions { display:flex; flex-wrap:wrap; justify-content:center; gap:10px; margin-top:20px; }
+.daily-footnote,.play-intro,.music-intro { color:#9a8aa5; font-size:.86rem; line-height:1.7; }
+.daily-footnote { margin:18px 0 0; }
+.play-corner { background:rgba(250,245,255,.72); }
+.play-intro,.music-intro { margin:0 auto 24px; text-align:center; }
+.game-card { display:inline-flex; flex-direction:column; vertical-align:top; align-items:center; width:min(100%,245px); min-height:280px; margin:8px; padding:23px 18px; border:1px solid white; border-radius:21px; background:rgba(255,255,255,.83); box-shadow:0 10px 28px rgba(108,83,139,.07); }
+.game-emoji { font-size:2rem; }
+.game-card p { color:#8a7b96; font-size:.86rem; line-height:1.6; }
+.sun-game { display:flex; flex-direction:column; align-items:center; gap:7px; margin:8px 0 12px; color:#9b82a8; font-size:.8rem; }
+#sunButton { width:66px; height:66px; border:0; border-radius:50%; background:#fff2c9; font-size:2.3rem; cursor:pointer; box-shadow:0 5px 16px rgba(220,174,87,.18); }
+.lucky-leaves { display:flex; gap:12px; margin:12px 0; }
+.leaf-button { border:0; border-radius:15px; padding:10px; background:#eef7e9; font-size:1.7rem; cursor:pointer; }
+.game-result { min-height:48px; color:#a66d9b !important; font-family:"Playfair Display",serif; }
+.music-corner { background:linear-gradient(135deg,rgba(255,250,253,.94),rgba(242,237,255,.9)); }
+.music-placeholder { max-width:560px; margin:auto; padding:28px 20px; border:1px dashed #d9bfdf; border-radius:22px; background:rgba(255,255,255,.62); }
+.music-icon { font-size:2.4rem; }
+.music-placeholder p { color:#8a7b96; line-height:1.7; }
+.music-placeholder span { color:#b07fa7; font-size:.75rem; font-weight:700; letter-spacing:.08em; text-transform:uppercase; }
+@media(max-width:620px) { .moon-surprise,.daily-corner,.play-corner,.music-corner { margin-top:38px; padding:27px 17px; } .game-card { width:100%; margin:8px 0; } }
