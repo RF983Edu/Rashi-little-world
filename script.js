@@ -213,3 +213,20 @@ document.getElementById("moodButton").addEventListener("click", () => {
   moodUsed.push(chosen);
   document.getElementById("moodMessage").textContent = moodMessages[chosen];
 });
+
+
+// Sunny also has a little roaming animation near the page controls.
+// The mascot never captures taps, so all buttons remain easy to use.
+const sunnyRoamer = document.getElementById("sunnyRoamer");
+const sunnyDog = sunnyRoamer.querySelector(".sunny-dog");
+const sunnyMovementMessages = [
+  "Sunny is doing a tiny patrol! 🐾",
+  "Sunny found a sunny spot beside the buttons. ☀️",
+  "A little wander, then a little rest. 🐶"
+];
+let sunnyMessageIndex = 0;
+sunnyRoamer.addEventListener("animationiteration", () => {
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  sunnyDog.title = sunnyMovementMessages[sunnyMessageIndex];
+  sunnyMessageIndex = (sunnyMessageIndex + 1) % sunnyMovementMessages.length;
+});
