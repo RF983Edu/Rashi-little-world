@@ -142,3 +142,20 @@ h1 { font-size: clamp(2.8rem, 10vw, 4.5rem); line-height: 1.05; margin: 0; color
 .music-placeholder p { color:#8a7b96; line-height:1.7; }
 .music-placeholder span { color:#b07fa7; font-size:.75rem; font-weight:700; letter-spacing:.08em; text-transform:uppercase; }
 @media(max-width:620px) { .moon-surprise,.daily-corner,.play-corner,.music-corner { margin-top:38px; padding:27px 17px; } .game-card { width:100%; margin:8px 0; } }
+
+
+/* Sunny gets up and wanders around near the page controls. */
+.sunny-roamer { position:fixed; z-index:19; left:4vw; bottom:104px; display:flex; align-items:flex-end; gap:4px; pointer-events:none; animation:sunny-patrol 18s ease-in-out infinite alternate; }
+.sunny-dog { display:block; font-size:clamp(2.5rem,5vw,3.5rem); line-height:1; transform-origin:50% 90%; animation:sunny-trot .42s ease-in-out infinite alternate; filter:drop-shadow(0 5px 4px rgba(100,75,80,.14)); }
+.sunny-shadow { width:34px; height:8px; margin-bottom:2px; border-radius:50%; background:rgba(94,74,105,.13); animation:sunny-shadow  .42s ease-in-out infinite alternate; }
+.sunny-paws { position:absolute; left:-12px; bottom:-5px; font-size:1rem; opacity:.7; animation:paw-trail 1.5s ease-in-out infinite; }
+@keyframes sunny-patrol { 0% { left:4vw; } 45% { left:42vw; } 100% { left:78vw; } }
+@keyframes sunny-trot { from { transform:translateY(0) rotate(-5deg) scaleX(1); } to { transform:translateY(-7px) rotate(5deg) scaleX(1); } }
+@keyframes sunny-shadow { from { transform:scaleX(.8); opacity:.45; } to { transform:scaleX(1.2); opacity:.2; } }
+@keyframes paw-trail { 0%,100% { opacity:0; transform:translateX(-4px); } 45% { opacity:.8; transform:translateX(0); } 70% { opacity:0; transform:translateX(5px); } }
+.buddy-avatar { animation:sunny-sit-bounce 2.8s ease-in-out infinite; }
+@keyframes sunny-sit-bounce { 0%,78%,100% { transform:translateY(0) rotate(0); } 84% { transform:translateY(-4px) rotate(-5deg); } 90% { transform:translateY(0) rotate(4deg); } }
+@media (prefers-reduced-motion: reduce) {
+  .sunny-roamer,.sunny-dog,.sunny-shadow,.sunny-paws,.buddy-avatar { animation:none !important; }
+}
+@media (max-width:620px) { .sunny-roamer { bottom:92px; } }
