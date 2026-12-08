@@ -1,37 +1,19 @@
 :root {
-  --pink: #f6c9df;
-  --pink-deep: #d978a8;
-  --lavender: #d9cff8;
-  --purple: #8066b5;
-  --ink: #493b5c;
-  --muted: #897c98;
-  --paper: rgba(255,255,255,.78);
+  --pink: #f6c9df; --pink-deep: #d978a8; --lavender: #d9cff8; --purple: #8066b5;
+  --ink: #493b5c; --muted: #897c98; --paper: rgba(255,255,255,.78);
 }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
-body {
-  margin: 0; min-height: 100vh; color: var(--ink);
-  font-family: "DM Sans", sans-serif;
-  background: linear-gradient(135deg, #fff3f8 0%, #f3edff 52%, #fff5fa 100%);
-  overflow-x: hidden;
-}
+body { margin: 0; min-height: 100vh; color: var(--ink); font-family: "DM Sans", sans-serif; background: linear-gradient(135deg, #fff3f8 0%, #f3edff 52%, #fff5fa 100%); overflow-x: hidden; }
 button { font: inherit; }
 .ambient { position: fixed; border-radius: 50%; filter: blur(2px); opacity: .55; pointer-events: none; z-index: -1; }
 .ambient-one { width: 340px; height: 340px; background: #f5cce3; top: -120px; left: -100px; }
 .ambient-two { width: 420px; height: 420px; background: #dcd2fb; right: -180px; bottom: -170px; }
 .welcome-screen { min-height: 100svh; display: grid; place-items: center; padding: 32px 18px 58px; position: relative; }
-.welcome-card {
-  width: min(100%, 560px); padding: clamp(30px, 6vw, 58px);
-  text-align: center; border: 1px solid rgba(255,255,255,.9);
-  border-radius: 30px; background: var(--paper);
-  box-shadow: 0 24px 80px rgba(115, 82, 145, .13);
-  backdrop-filter: blur(16px); animation: rise .8s ease both;
-}
-.tiny-label, .hero-kicker, .bottom-note, .card-kicker {
-  letter-spacing: .19em; font-size: .68rem; font-weight: 700; color: var(--purple);
-}
+.welcome-card { width: min(100%, 560px); padding: clamp(30px, 6vw, 58px); text-align: center; border: 1px solid rgba(255,255,255,.9); border-radius: 30px; background: var(--paper); box-shadow: 0 24px 80px rgba(115,82,145,.13); backdrop-filter: blur(16px); animation: rise .8s ease both; }
+.tiny-label, .hero-kicker, .bottom-note, .card-kicker { letter-spacing: .19em; font-size: .68rem; font-weight: 700; color: var(--purple); }
 .tiny-label { display: flex; align-items: center; justify-content: center; gap: 10px; }
-.tiny-label span { width: 22px; height: 1px; background: #c5afdF; }
+.tiny-label span { width: 22px; height: 1px; background: #c5afdf; }
 .heart-mark { font-size: 3.2rem; line-height: 1.5; color: var(--pink-deep); margin-top: 14px; }
 .eyebrow { color: var(--muted); font-size: .88rem; margin: 4px 0 12px; }
 h1, h2, h3 { font-family: "Playfair Display", Georgia, serif; }
@@ -42,7 +24,7 @@ h1 { font-size: clamp(2.8rem, 10vw, 4.5rem); line-height: 1.05; margin: 0; color
 .button { border: 0; border-radius: 999px; padding: 13px 23px; cursor: pointer; transition: transform .2s, box-shadow .2s, background .2s; }
 .button:hover { transform: translateY(-2px); }
 .button:focus-visible { outline: 3px solid #8f75c3; outline-offset: 4px; }
-.button-primary { color: white; background: linear-gradient(110deg, #df8bb4, #927bc8); box-shadow: 0 9px 22px rgba(164, 112, 174, .25); }
+.button-primary { color: white; background: linear-gradient(110deg, #df8bb4, #927bc8); box-shadow: 0 9px 22px rgba(164,112,174,.25); }
 .button-primary span { margin-left: 8px; }
 .button-quiet { color: #786b87; background: #f1ebf8; }
 .response { min-height: 22px; color: #947b9e; font-size: .83rem; margin: 18px 0 0; }
@@ -69,9 +51,20 @@ h1 { font-size: clamp(2.8rem, 10vw, 4.5rem); line-height: 1.05; margin: 0; color
 .note-card h3 { font-size: 2rem; margin: 8px 0 14px; }
 .note-card > p:not(.card-kicker) { color: #7f718c; line-height: 1.9; }
 .note-sign { display: block; margin-top: 20px; color: #bd78a2; font-family: "Playfair Display", serif; font-style: italic; }
-.little-things { padding: 75px 0 25px; }
 .section-heading { display: flex; justify-content: center; align-items: center; gap: 16px; color: #b18bc8; }
 .section-heading h3 { color: #5b476f; font-size: 1.7rem; text-align: center; }
+.memory-gallery { padding: 70px 0 28px; text-align: center; }
+.gallery-intro { color: #8b7c98; margin: 0 auto 28px; line-height: 1.7; }
+.photo-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; align-items: start; }
+.photo-card { margin: 0; padding: 12px 12px 17px; background: rgba(255,255,255,.88); border: 1px solid white; border-radius: 22px; box-shadow: 0 14px 35px rgba(108,83,139,.12); transform: rotate(-1.5deg); transition: transform .25s, box-shadow .25s; }
+.photo-card:nth-child(2) { transform: rotate(1.7deg); margin-top: 18px; }
+.photo-card:nth-child(3) { transform: rotate(-1deg); }
+.photo-card:hover { transform: translateY(-6px) rotate(0); box-shadow: 0 20px 40px rgba(108,83,139,.17); }
+.photo-frame { position: relative; overflow: hidden; aspect-ratio: 4 / 5; border-radius: 15px; background: linear-gradient(135deg, #f8d9e9, #e4dcfb); border: 3px solid #fff; outline: 2px dashed #d7b5d8; outline-offset: -7px; }
+.photo-frame img { display: block; width: 100%; height: 100%; object-fit: cover; filter: saturate(1.08) contrast(1.02); }
+.photo-card figcaption { padding: 14px 5px 0; color: #8d6395; font-family: "Playfair Display", serif; font-size: 1.08rem; }
+.gallery-footnote { color: #ad83aa; font-size: .88rem; font-style: italic; margin: 25px 0 0; }
+.little-things { padding: 55px 0 25px; }
 .tile-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 25px; }
 .tile { padding: 26px 18px; text-align: center; border-radius: 20px; background: rgba(255,255,255,.65); border: 1px solid rgba(255,255,255,.9); }
 .tile > span { font-size: 2rem; }
@@ -98,6 +91,8 @@ h1 { font-size: clamp(2.8rem, 10vw, 4.5rem); line-height: 1.05; margin: 0; color
   .topbar { padding: 20px 17px; } .nav-note { font-size: .7rem; }
   .hero { padding: 65px 18px 80px; } .hero-flower { right: 2%; top: 5px; font-size: 3.5rem; }
   .tile-grid, .nickname-grid { grid-template-columns: 1fr; }
+  .photo-grid { grid-template-columns: 1fr; max-width: 360px; margin: auto; gap: 18px; }
+  .photo-card, .photo-card:nth-child(2), .photo-card:nth-child(3) { margin: 0; transform: none; }
   .tile { padding: 20px; }
 }
 @media (prefers-reduced-motion: reduce) {
