@@ -159,3 +159,22 @@ h1 { font-size: clamp(2.8rem, 10vw, 4.5rem); line-height: 1.05; margin: 0; color
   .sunny-roamer,.sunny-dog,.sunny-shadow,.sunny-paws,.buddy-avatar { animation:none !important; }
 }
 @media (max-width:620px) { .sunny-roamer { bottom:92px; } }
+
+
+/* Sunny's 3D puppy look and walking patrol */
+.sunny-dog { width:88px; height:88px; object-fit:contain; font-size:0; filter:drop-shadow(0 7px 7px rgba(91,71,111,.18)); animation:sunny-trot .42s ease-in-out infinite alternate; }
+.sunny-roamer { animation:sunny-patrol 18s ease-in-out infinite; }
+@keyframes sunny-patrol {
+  0% { left:4vw; transform:scaleX(1); }
+  48% { left:78vw; transform:scaleX(1); }
+  52% { left:78vw; transform:scaleX(-1); }
+  100% { left:4vw; transform:scaleX(-1); }
+}
+@keyframes sunny-trot {
+  from { transform:translateY(1px) rotate(-2deg) scale(1); }
+  to { transform:translateY(-8px) rotate(3deg) scale(1.025); }
+}
+.buddy-dog-image { display:block; width:58px; height:58px; object-fit:contain; }
+.buddy-avatar { display:grid; place-items:center; overflow:visible; }
+@media (max-width:620px) { .sunny-dog { width:72px; height:72px; } .buddy-dog-image { width:50px; height:50px; } }
+@media (prefers-reduced-motion: reduce) { .sunny-roamer,.sunny-dog { animation:none !important; } }
