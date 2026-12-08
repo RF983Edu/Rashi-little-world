@@ -43,6 +43,64 @@
         <p>For Rashi — aka the one with approximately a million nicknames. ✨</p>
         <div class="hero-flower" aria-hidden="true">✿</div>
       </header>
+
+        <section class="moon-surprise" aria-labelledby="moonTitle">
+          <span class="section-kicker">A LITTLE QUESTION FOR YOU</span>
+          <h3 id="moonTitle">Do you know what is brighter and more beautiful than the Moon?</h3>
+          <button class="button button-primary" id="moonRevealButton">What? ✨</button>
+          <p class="moon-answer" id="moonAnswer" aria-live="polite" hidden>What's there to doubt? It's clearly youuu! 🌙💗</p>
+        </section>
+
+        <section class="daily-corner" aria-labelledby="dailyTitle">
+          <div class="section-heading"><span>☀️</span><h3 id="dailyTitle">A little note for this moment</h3><span>🌙</span></div>
+          <p class="daily-label" id="dailyLabel">A little something for you</p>
+          <h4 id="dailyHeading">A fresh thought</h4>
+          <p class="daily-message" id="dailyMessage" aria-live="polite">Loading a little note...</p>
+          <p class="daily-story" id="dailyStory"></p>
+          <div class="daily-actions">
+            <button class="button button-primary" id="newDailyButton">Another little note ♡</button>
+            <button class="button button-quiet" id="speakDailyButton">🔊 Listen</button>
+          </div>
+          <p class="daily-footnote">A new thought for each visit. Sunny picked this one for you. 🐾</p>
+        </section>
+
+        <section class="play-corner" aria-labelledby="playTitle">
+          <div class="section-heading"><span>🎈</span><h3 id="playTitle">The boredom-buster corner</h3><span>🎈</span></div>
+          <p class="play-intro">Need a tiny break? Pick a little game and let Sunny keep you company.</p>
+          <div class="game-card">
+            <span class="game-emoji" aria-hidden="true">🌼</span>
+            <h4>Catch the sunshine</h4>
+            <p>Tap the sunshine and see how many you can collect!</p>
+            <div class="sun-game"><span id="sunScore">0 sunshine collected</span><button id="sunButton" aria-label="Collect sunshine">☀️</button></div>
+            <button class="button button-quiet" id="sunResetButton">Start again</button>
+          </div>
+          <div class="game-card">
+            <span class="game-emoji" aria-hidden="true">🍀</span>
+            <h4>Lucky little pick</h4>
+            <p>Choose a leaf to reveal a cheerful surprise.</p>
+            <div class="lucky-leaves"><button class="leaf-button" data-leaf="0">🍃</button><button class="leaf-button" data-leaf="1">🍀</button><button class="leaf-button" data-leaf="2">🌿</button></div>
+            <p class="game-result" id="luckyResult" aria-live="polite">Your little surprise is waiting...</p>
+          </div>
+          <div class="game-card mood-card">
+            <span class="game-emoji" aria-hidden="true">💌</span>
+            <h4>A tiny mood-lifter</h4>
+            <p>Tap whenever you need a kind thought.</p>
+            <p class="game-result" id="moodMessage" aria-live="polite">You don't have to do everything at once. One small step is enough. 🌷</p>
+            <button class="button button-primary" id="moodButton">Make me smile</button>
+          </div>
+        </section>
+
+        <section class="music-corner" aria-labelledby="musicTitle">
+          <div class="section-heading"><span>🎧</span><h3 id="musicTitle">The songs corner</h3><span>🎶</span></div>
+          <p class="music-intro">A little shelf for the songs that used to be part of your everyday soundtrack. ♡</p>
+          <div class="music-placeholder">
+            <div class="music-icon">🎵</div>
+            <h4>Your little playlist is waiting</h4>
+            <p>We'll add your favourite tracks here with play buttons. For now, this space is saved for the songs you used to listen to.</p>
+            <span>Coming soon · curated with care</span>
+          </div>
+        </section>
+
       <div class="content-wrap">
         <article class="note-card">
           <div class="card-icon">💌</div>
