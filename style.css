@@ -77,6 +77,13 @@ h1 { font-size: clamp(2.8rem, 10vw, 4.5rem); line-height: 1.05; margin: 0; color
 .tile > span { font-size: 2rem; }
 .tile h4 { margin: 12px 0 6px; color: #66527d; }
 .tile p { margin: 0; color: #93859e; font-size: .85rem; }
+.nickname-section { padding: 55px 0 20px; text-align: center; }
+.nickname-intro { color: #8b7c98; margin: 4px auto 25px; line-height: 1.7; }
+.nickname-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 13px; }
+.nickname-chip { display: flex; align-items: center; justify-content: center; gap: 9px; min-height: 66px; padding: 15px 12px; border: 1px solid rgba(255,255,255,.95); border-radius: 17px; background: linear-gradient(135deg, rgba(255,255,255,.86), rgba(250,231,245,.78)); color: #715b88; font-weight: 700; box-shadow: 0 8px 24px rgba(108,83,139,.06); transition: transform .2s, box-shadow .2s; }
+.nickname-chip:hover { transform: translateY(-3px); box-shadow: 0 12px 26px rgba(108,83,139,.12); }
+.nickname-chip span { overflow-wrap: anywhere; }
+.nickname-footnote { margin: 22px 0 0; color: #b078a0; font-family: "Playfair Display", serif; font-style: italic; }
 .footer { text-align: center; padding: 65px 15px 55px; color: #8d7b9c; }
 .footer-heart { color: #d978a8; font-size: 2.2rem; }
 .footer p { margin: 7px 0; }
@@ -90,7 +97,7 @@ h1 { font-size: clamp(2.8rem, 10vw, 4.5rem); line-height: 1.05; margin: 0; color
   .welcome-card { border-radius: 24px; }
   .topbar { padding: 20px 17px; } .nav-note { font-size: .7rem; }
   .hero { padding: 65px 18px 80px; } .hero-flower { right: 2%; top: 5px; font-size: 3.5rem; }
-  .tile-grid { grid-template-columns: 1fr; }
+  .tile-grid, .nickname-grid { grid-template-columns: 1fr; }
   .tile { padding: 20px; }
 }
 @media (prefers-reduced-motion: reduce) {
