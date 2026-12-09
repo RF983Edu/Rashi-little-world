@@ -302,3 +302,25 @@ h1 { font-size: clamp(2.8rem, 10vw, 4.5rem); line-height: 1.05; margin: 0; color
 .escape-prank{max-width:760px;margin:35px auto;padding:30px clamp(18px,4vw,38px);text-align:center;border:1px solid #f2dfef;border-radius:26px;background:linear-gradient(145deg,#fff8fc,#f5f0ff);box-shadow:0 14px 40px rgba(108,83,139,.08)}
 .escape-prank h2{font-family:"Playfair Display",serif;color:#745b85;font-size:clamp(1.5rem,4vw,2rem);margin:12px 0}.escape-prank>p{color:#887992;line-height:1.7}.escape-door{position:relative;width:min(230px,75%);height:205px;margin:22px auto 12px;padding:15px;border:8px solid #d8c4e5;border-radius:12px 12px 5px 5px;background:linear-gradient(135deg,#cda9d8,#a98ac5);box-shadow:inset 0 0 0 3px #f9effb,0 10px 22px #80658b22;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;transform-origin:bottom center}.door-top{width:100%;display:flex;justify-content:space-between;color:#fff;font-size:.7rem;font-weight:800;letter-spacing:.18em}.door-symbol{font-size:3.5rem}.door-locks{font-size:1.35rem;letter-spacing:.12em;filter:drop-shadow(0 2px 1px #755b7c33)}.escape-line{min-height:28px;font-weight:600}.escape-prank .escape-final{max-width:540px;margin:18px auto 0;padding:18px;border-radius:17px;background:#fff;border:1px solid #f1dceb;color:#98658b;font-weight:600}.escape-final[hidden]{display:none}.escape-door.door-two{transform:rotate(-1deg);border-color:#c6b4dc;background:linear-gradient(135deg,#b8a6d8,#8e7db8)}.escape-door.door-open{transform:scale(.97);opacity:.8;transition:.35s ease}
 @media(prefers-reduced-motion:reduce){.escape-door{transition:none}}
+
+/* Illustrated doors with drawn chains and padlocks */
+.escape-scene{position:relative;width:min(360px,92%);height:270px;margin:24px auto 18px;display:grid;place-items:center;perspective:900px}
+.illustrated-door{position:absolute;width:190px;height:252px;border:9px solid #d8c4e5;border-bottom-width:12px;border-radius:10px 10px 3px 3px;background:linear-gradient(145deg,#b991d0,#8868a8);box-shadow:inset 0 0 0 3px #f6eafa,0 13px 24px #6d507a30;overflow:hidden;transform-origin:left center;transition:opacity .45s,transform .5s}
+.door-first{z-index:2}.door-second{z-index:1;opacity:0;transform:translateX(25px) scale(.94);background:linear-gradient(145deg,#a994d0,#71618f)}
+.door-label{position:absolute;top:12px;left:0;right:0;text-align:center;color:#fff;font-size:.62rem;font-weight:800;letter-spacing:.2em}
+.door-inset{position:absolute;inset:42px 17px 17px;border:3px solid #e9d9f0;border-radius:5px;background:linear-gradient(145deg,#b18bc7,#9875b2);box-shadow:inset 0 0 0 5px #9b78b3}
+.door-handle{position:absolute;right:23px;top:133px;width:10px;height:10px;border-radius:50%;background:#f4d99a;box-shadow:0 0 0 3px #a97f51}
+.chain{position:absolute;left:15px;right:15px;height:12px;border-top:5px solid #d5d0da;border-bottom:3px solid #827b8d;filter:drop-shadow(0 2px 1px #493d55aa);background:repeating-linear-gradient(90deg,transparent 0 7px,#aaa4b3 7px 11px,transparent 11px 16px);transform:rotate(-8deg);transform-origin:center}
+.chain-a{top:100px}.chain-b{top:161px;transform:rotate(9deg)}.chain-c{top:130px;transform:rotate(-2deg);display:none}
+.drawn-lock{position:absolute;width:24px;height:27px;border-radius:5px;background:linear-gradient(110deg,#f4d99a,#b9874c);border:2px solid #916b45;box-shadow:0 3px 5px #4d365355}
+.drawn-lock:before{content:"";position:absolute;width:11px;height:12px;left:4.5px;top:-12px;border:3px solid #c7c2ce;border-bottom:0;border-radius:9px 9px 0 0}
+.drawn-lock:after{content:"";position:absolute;width:4px;height:7px;left:8px;top:8px;border-radius:4px;background:#795a42}
+.lock-a{left:48px;top:91px}.lock-b{right:48px;top:151px}.door-second .lock-a{left:30px;top:91px}.door-second .lock-b{right:30px;top:151px}.door-second .lock-c{left:83px;top:121px}
+.escape-scene.first-rattle .door-first{animation:doorRattle .48s ease}
+.escape-scene.second-door .door-first{opacity:0;transform:translateX(-38px) rotateY(-22deg)}
+.escape-scene.second-door .door-second{opacity:1;transform:translateX(0) scale(1)}.escape-scene.second-door .chain-c{display:block}
+.escape-scene.second-rattle .door-second{animation:doorRattle .5s ease}
+.escape-scene.final-glow .door-second{filter:drop-shadow(0 0 18px #f5d4f0);transform:scale(.96);opacity:.72}
+.escape-scene.final-glow .chain,.escape-scene.final-glow .drawn-lock{opacity:.35}
+@keyframes doorRattle{0%,100%{translate:0 0}20%{translate:-5px 0}40%{translate:5px 0}60%{translate:-4px 0}80%{translate:3px 0}}
+@media(prefers-reduced-motion:reduce){.illustrated-door,.escape-scene *{animation:none!important;transition:none!important}}
