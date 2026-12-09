@@ -81,6 +81,15 @@
             <div class="lucky-leaves"><button class="leaf-button" data-leaf="0">🍃</button><button class="leaf-button" data-leaf="1">🍀</button><button class="leaf-button" data-leaf="2">🌿</button></div>
             <p class="game-result" id="luckyResult" aria-live="polite">Your little surprise is waiting...</p>
           </div>
+          <div class="game-card treasure-game">
+            <span class="game-emoji" aria-hidden="true">🦴</span>
+            <h4>Sunny's little treasure trail</h4>
+            <p>Find the hidden paw-print in three rounds. Choose one path each round and collect clues!</p>
+            <div class="treasure-paths"><button class="path-button" data-path="0" aria-label="Choose flower path">🌸</button><button class="path-button" data-path="1" aria-label="Choose star path">⭐</button><button class="path-button" data-path="2" aria-label="Choose moon path">🌙</button></div>
+            <p class="game-result" id="treasureResult" aria-live="polite">Sunny is ready. Pick your first path!</p>
+            <div class="treasure-progress" id="treasureProgress">Clues: 0 / 3</div>
+            <button class="button button-quiet" id="treasureReset">Restart trail</button>
+          </div>
           <div class="game-card mood-card">
             <span class="game-emoji" aria-hidden="true">💌</span>
             <h4>A tiny mood-lifter</h4>
@@ -93,12 +102,13 @@
         <section class="music-corner" aria-labelledby="musicTitle">
           <div class="section-heading"><span>🎧</span><h3 id="musicTitle">The songs corner</h3><span>🎶</span></div>
           <p class="music-intro">A little shelf for the songs that used to be part of your everyday soundtrack. ♡</p>
-          <div class="music-placeholder">
-            <div class="music-icon">🎵</div>
-            <h4>Your little playlist is waiting</h4>
-            <p>We'll add your favourite tracks here with play buttons. For now, this space is saved for the songs you used to listen to.</p>
-            <span>Coming soon · curated with care</span>
+          <div class="song-grid">
+            <a class="song-card" href="https://www.youtube.com/results?search_query=My+Special+Girl+song" target="_blank" rel="noopener"><span>🎀</span><strong>My Special Girl</strong><small>Open song search ↗</small></a>
+            <a class="song-card" href="https://www.youtube.com/results?search_query=Kalyani+song" target="_blank" rel="noopener"><span>🌷</span><strong>Kalyani</strong><small>Open song search ↗</small></a>
+            <a class="song-card" href="https://www.youtube.com/results?search_query=Kya+Fitoor+Hindi+version" target="_blank" rel="noopener"><span>🎧</span><strong>Kya Fitoor</strong><small>Hindi version · Open search ↗</small></a>
+            <a class="song-card" href="https://www.youtube.com/results?search_query=Majboor+song" target="_blank" rel="noopener"><span>🌙</span><strong>Majboor</strong><small>Open song search ↗</small></a>
           </div>
+          <p class="playlist-note">A little playlist shelf for the songs you enjoy. Tap a card to find the track. ♡</p>
         </section>
 
       <div class="content-wrap">
