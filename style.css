@@ -292,3 +292,8 @@ h1 { font-size: clamp(2.8rem, 10vw, 4.5rem); line-height: 1.05; margin: 0; color
 .journey-footer{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:15px}.journey-footer p{margin:0;color:#8c7a95;font-size:.8rem;line-height:1.5}.journey-footer .button{white-space:nowrap}
 @media(max-width:700px){.game-journey{padding:19px}.quest-badges{grid-template-columns:repeat(2,minmax(0,1fr))}.journey-footer{align-items:flex-start;flex-direction:column}.journey-heading{align-items:flex-start}}
 @media(prefers-reduced-motion:reduce){.journey-track span{transition:none}}
+
+/* Personal Friendship Day reveal */
+.friendship-day-surprise{max-width:760px;margin:35px auto;padding:34px clamp(20px,5vw,42px);text-align:center;border:1px solid rgba(255,255,255,.95);border-radius:26px;background:linear-gradient(135deg,rgba(255,248,252,.96),rgba(244,237,255,.94));box-shadow:0 14px 42px rgba(108,83,139,.09)}
+.friendship-day-surprise h2{margin:13px auto 12px;color:#624d78;font-family:"Playfair Display",serif;font-size:clamp(1.45rem,4vw,2.1rem);line-height:1.4}.friendship-day-surprise>p{color:#887992;line-height:1.75}.friendship-answer{max-width:570px;margin:20px auto 0;padding:19px 21px;border:1px solid #f0ddea;border-radius:18px;background:rgba(255,255,255,.82);animation:rise .4s ease both}.friendship-answer[hidden]{display:none}.friendship-answer p{margin:6px 0;color:#806d8b;line-height:1.8}.friendship-answer strong{color:#bd78a7}
+@media(prefers-reduced-motion:reduce){.friendship-answer{animation:none}}
