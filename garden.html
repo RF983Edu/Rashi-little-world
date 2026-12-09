@@ -52,6 +52,23 @@
       <button class="button button-quiet" id="gardenReset" type="button">Let the flowers bloom again ↻</button>
     </section>
 
+
+    <section class="treasure-chest-section page-panel" aria-labelledby="treasureTitle">
+      <span class="section-kicker">A SECRET LITTLE DISCOVERY</span>
+      <h2 id="treasureTitle">The Hidden Treasure Chest</h2>
+      <p>Something lovely is tucked away beneath the garden flowers. Want to take a peek?</p>
+      <button class="treasure-chest-button" id="treasureChest" type="button" aria-expanded="false" aria-controls="treasureContents">
+        <span class="chest-art" aria-hidden="true">🧰</span>
+        <strong>Open the treasure chest</strong>
+        <small>Tap to discover three little keepsakes</small>
+      </button>
+      <div class="treasure-contents" id="treasureContents" hidden>
+        <article class="treasure-note"><span>🌟</span><h3>A little reminder</h3><p>Your ideas, your humour and your own way of seeing things make you wonderfully you.</p></article>
+        <article class="treasure-note"><span>🎵</span><h3>A tiny mission</h3><p>Play a favourite song, take a breather and let yourself enjoy a small happy moment today.</p></article>
+        <article class="treasure-note"><span>🦋</span><h3>A friendship keepsake</h3><p>Thanks for being part of this little collection of memories, jokes and cheerful moments.</p></article>
+      </div>
+      <p class="treasure-unlocked" id="treasureUnlocked" aria-live="polite"></p>
+    </section>
     <section class="garden-footer-note"><span>🌼</span><p>Little things can make a day brighter. Take your time and enjoy the garden.</p><span>🦋</span></section>
     <footer class="footer"><div class="footer-heart">♡</div><p>Thanks for visiting this little garden.</p><strong>From your bestie ❤️</strong><small>Made with care, just for you.</small></footer>
   </main>
