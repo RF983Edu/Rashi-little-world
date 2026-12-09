@@ -49,4 +49,19 @@
   });
   flowers.forEach(button => button.setAttribute("aria-pressed","false"));
   updateProgress();
+
+  const chest = document.getElementById("treasureChest");
+  const treasure = document.getElementById("treasureContents");
+  const unlocked = document.getElementById("treasureUnlocked");
+  if (chest && treasure) {
+    chest.addEventListener("click", () => {
+      const opening = chest.getAttribute("aria-expanded") !== "true";
+      chest.setAttribute("aria-expanded", String(opening));
+      treasure.hidden = !opening;
+      chest.querySelector(".chest-art").textContent = opening ? "🗝️" : "🧰";
+      chest.querySelector("strong").textContent = opening ? "Close the treasure chest" : "Open the treasure chest";
+      chest.querySelector("small").textContent = opening ? "Your keepsakes are safe inside" : "Tap to discover three little keepsakes";
+      unlocked.textContent = opening ? "Treasure found! Three little keepsakes for your day. ✨" : "";
+    });
+  }
 })();
