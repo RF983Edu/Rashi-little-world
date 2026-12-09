@@ -1,0 +1,1 @@
+(()=>{const button=document.getElementById("friendshipRevealButton");const answer=document.getElementById("friendshipAnswer");if(!button||!answer)return;button.addEventListener("click",()=>{answer.hidden=false;button.textContent="Our special day 💗";button.disabled=true;});})();
