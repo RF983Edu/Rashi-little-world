@@ -324,3 +324,31 @@ h1 { font-size: clamp(2.8rem, 10vw, 4.5rem); line-height: 1.05; margin: 0; color
 .escape-scene.final-glow .chain,.escape-scene.final-glow .drawn-lock{opacity:.35}
 @keyframes doorRattle{0%,100%{translate:0 0}20%{translate:-5px 0}40%{translate:5px 0}60%{translate:-4px 0}80%{translate:3px 0}}
 @media(prefers-reduced-motion:reduce){.illustrated-door,.escape-scene *{animation:none!important;transition:none!important}}
+
+
+/* Interactive Wish Well */
+.wish-well-section{max-width:760px;margin:30px auto;text-align:center;background:linear-gradient(145deg,rgba(255,255,255,.92),rgba(241,235,255,.9))}
+.wish-well-section>p{color:#887992;line-height:1.75}
+.wish-well-section h2{margin:9px 0;color:#624d78;font-size:clamp(1.55rem,4vw,2rem)}
+.wish-well-art{position:relative;width:190px;height:130px;margin:14px auto 8px;display:grid;place-items:center;border-radius:50%;background:radial-gradient(ellipse,#e6dcf8 0%,#f7effa 58%,transparent 70%)}
+.well-bucket{font-size:4.5rem;filter:drop-shadow(0 7px 7px #7e659022);animation:well-bob 3s ease-in-out infinite}
+.well-water{position:absolute;bottom:12px;right:29px;font-size:1.45rem;animation:well-drop 2.2s ease-in-out infinite}
+.wish-well-art .wish-well-art{margin:0}
+.well-sparkle{position:absolute;color:#c18cc0;font-size:1.6rem;animation:float 3s ease-in-out infinite}
+.sparkle-left{left:16px;top:24px}.sparkle-right{right:14px;top:18px;animation-delay:1s}
+.wish-form{max-width:480px;margin:10px auto 0;text-align:left}
+.wish-form label{display:block;margin:0 0 7px;color:#715b88;font-size:.86rem;font-weight:700}
+.wish-form textarea{width:100%;resize:vertical;min-height:75px;padding:13px 14px;border:1px solid #e6d8ed;border-radius:15px;background:#fff;color:#59456e;font:inherit;line-height:1.6}
+.wish-form textarea:focus{outline:3px solid #eadcf3;border-color:#b89bca}
+.wish-form-footer{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:10px}
+.wish-form-footer small{color:#a18eae}
+.wish-response{max-width:480px;margin:20px auto 0;padding:21px;border:1px solid #f0ddea;border-radius:19px;background:#fff9fd;animation:rise .35s ease both}
+.wish-response[hidden]{display:none}
+.wish-response-icon{display:block;font-size:2rem;margin-bottom:8px}
+.wish-response strong{color:#916a9d;font-family:"Playfair Display",serif;font-size:1.1rem}
+.wish-response p{color:#82738f;line-height:1.75}
+.wish-privacy-note{font-size:.74rem;color:#a18eae!important;margin-top:17px}
+@keyframes well-bob{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-7px) rotate(3deg)}}
+@keyframes well-drop{0%,100%{transform:translateY(0);opacity:.6}50%{transform:translateY(-7px);opacity:1}}
+@media(max-width:620px){.wish-form-footer{align-items:flex-start;flex-direction:column}.wish-form-footer .button{width:100%}}
+@media(prefers-reduced-motion:reduce){.well-bucket,.well-water,.well-sparkle{animation:none!important}}
