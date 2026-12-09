@@ -69,10 +69,26 @@
       </div>
       <p class="treasure-unlocked" id="treasureUnlocked" aria-live="polite"></p>
     </section>
+    <section class="wish-well-section page-panel" aria-labelledby="wishWellTitle">
+      <span class="section-kicker">A LITTLE WISHING CORNER</span>
+      <h2 id="wishWellTitle">The Wish Well ✨</h2>
+      <p>Have a little wish for today? Write it down, drop it into the well and receive a tiny note of encouragement.</p>
+      <div class="wish-well-art" aria-hidden="true"><span class="well-sparkle sparkle-left">✦</span><span class="well-bucket">🪣</span><span class="well-water">💧</span><span class="well-sparkle sparkle-right">✧</span></div>
+      <form class="wish-form" id="wishForm">
+        <label for="wishInput">Your little wish</label>
+        <textarea id="wishInput" maxlength="140" rows="2" placeholder="I hope today brings..." required></textarea>
+        <div class="wish-form-footer"><small id="wishCount">0 / 140</small><button class="button button-primary" type="submit">Drop my wish ✨</button></div>
+      </form>
+      <div class="wish-response" id="wishResponse" aria-live="polite" hidden>
+        <span class="wish-response-icon">🌟</span><strong>Your wish is floating into the stars...</strong><p id="wishResponseText"></p>
+        <button class="button button-quiet" id="wishAgain" type="button">Make another wish</button>
+      </div>
+      <p class="wish-privacy-note">Your wish stays in this page while you use it; it isn't sent anywhere.</p>
+    </section>
     <section class="garden-footer-note"><span>🌼</span><p>Little things can make a day brighter. Take your time and enjoy the garden.</p><span>🦋</span></section>
     <footer class="footer"><div class="footer-heart">♡</div><p>Thanks for visiting this little garden.</p><strong>From your bestie ❤️</strong><small>Made with care, just for you.</small></footer>
   </main>
-  <script src="garden.js"></script>
+  <script src="garden.js"></script>\n  <script src="wish-well.js"></script>
   <script src="pages.js"></script>
 </body>
 </html>
