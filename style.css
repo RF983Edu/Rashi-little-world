@@ -178,3 +178,26 @@ h1 { font-size: clamp(2.8rem, 10vw, 4.5rem); line-height: 1.05; margin: 0; color
 .buddy-avatar { display:grid; place-items:center; overflow:visible; }
 @media (max-width:620px) { .sunny-dog { width:72px; height:72px; } .buddy-dog-image { width:50px; height:50px; } }
 @media (prefers-reduced-motion: reduce) { .sunny-roamer,.sunny-dog { animation:none !important; } }
+
+
+/* Sunny now rests in one spot and wags his tail; he only trots when invited. */
+.sunny-roamer { left:4vw !important; bottom:26px !important; animation:none !important; transform:none !important; }
+.sunny-dog { animation:none !important; transform-origin:50% 90%; }
+.sunny-roamer::after { content:""; position:absolute; width:22px; height:25px; left:64px; bottom:48px; border:7px solid #d69a51; border-left-color:transparent; border-bottom-color:transparent; border-radius:50%; transform-origin:4px 21px; animation:sunny-tail-wag .55s ease-in-out infinite alternate; filter:drop-shadow(1px 2px 1px rgba(80,50,30,.12)); }
+@keyframes sunny-tail-wag { from { transform:rotate(-28deg); } to { transform:rotate(32deg); } }
+.sunny-roamer.walking { animation:sunny-short-walk 1.25s ease-in-out both !important; }
+.sunny-roamer.walking .sunny-dog { animation:sunny-walk-bob .2s ease-in-out infinite alternate !important; }
+@keyframes sunny-short-walk { 0% { transform:translateX(0) scaleX(1); } 45% { transform:translateX(130px) scaleX(1); } 50% { transform:translateX(130px) scaleX(-1); } 95% { transform:translateX(0) scaleX(-1); } 100% { transform:translateX(0) scaleX(1); } }
+@keyframes sunny-walk-bob { from { translate:0 0; } to { translate:0 -5px; } }
+.sunny-shadow,.sunny-paws { display:none !important; }
+.song-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; max-width:720px; margin:24px auto 12px; }
+.song-card { display:flex; flex-direction:column; align-items:center; gap:8px; padding:22px 14px; color:#69547d; text-decoration:none; border:1px solid white; border-radius:20px; background:rgba(255,255,255,.82); box-shadow:0 9px 24px rgba(108,83,139,.08); transition:transform .2s,box-shadow .2s; }
+.song-card:hover { transform:translateY(-4px); box-shadow:0 14px 28px rgba(108,83,139,.13); }
+.song-card span { font-size:1.8rem; }.song-card strong { font-family:"Playfair Display",serif; font-size:1.12rem; }.song-card small,.playlist-note { color:#9a87a6; font-size:.78rem; }
+.playlist-note { line-height:1.7; }
+.treasure-paths { display:flex; gap:10px; margin:12px 0; }
+.path-button { width:52px; height:52px; border:1px solid #e8d9ed; border-radius:16px; background:#fbf5ff; font-size:1.55rem; cursor:pointer; transition:transform .2s,background .2s; }
+.path-button:hover { transform:translateY(-4px) rotate(-5deg); background:#f4e8fa; }
+.treasure-progress { margin:2px 0 12px; color:#a77aa1; font-size:.82rem; font-weight:700; }
+@media(max-width:620px) { .song-grid { grid-template-columns:1fr; } .sunny-roamer { bottom:16px !important; } }
+@media(prefers-reduced-motion:reduce) { .sunny-roamer::after,.sunny-roamer.walking,.sunny-roamer.walking .sunny-dog { animation:none !important; } }
