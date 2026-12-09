@@ -242,3 +242,21 @@ h1 { font-size: clamp(2.8rem, 10vw, 4.5rem); line-height: 1.05; margin: 0; color
 @keyframes butterfly-drift{0%,100%{transform:translate(0,0) rotate(-8deg)}50%{transform:translate(13px,-15px) rotate(9deg)}}
 @media(max-width:620px){.garden-intro{align-items:flex-start;gap:13px}.garden-sun{flex-basis:55px;width:55px;height:55px;font-size:1.8rem}.secret-garden{min-height:290px}.garden-flower-bed{min-height:260px;padding:60px 7px 18px;gap:1px}.garden-flower{min-height:160px}.garden-flower::before{height:72px}.garden-flower::after{bottom:54px;width:19px}.flower-name{padding:4px 6px;font-size:.58rem}.garden-ground{height:45px;font-size:1.2rem}}
 @media(prefers-reduced-motion:reduce){.garden-butterfly{animation:none!important}.garden-flower,.flower-head,.garden-progress-track span{transition:none!important}}
+
+
+/* Gentle evening ambience for the Secret Garden */
+.secret-garden{isolation:isolate}
+.garden-sky{z-index:0;pointer-events:none}
+.garden-firefly{position:absolute;width:7px;height:7px;border-radius:50%;background:#fff7a8;box-shadow:0 0 8px 3px rgba(255,235,130,.7);animation:firefly-glow 2.8s ease-in-out infinite}
+.firefly-one{top:34%;left:18%}.firefly-two{top:62%;left:43%;animation-delay:.8s}.firefly-three{top:27%;right:38%;animation-delay:1.4s}.firefly-four{top:58%;right:13%;animation-delay:2s}
+.falling-petal{position:absolute;top:-35px;font-size:1.05rem;opacity:.72;animation:petal-fall 9s linear infinite}
+.petal-one{left:36%;animation-delay:-2s}.petal-two{left:68%;animation-delay:-6s;animation-duration:11s}.petal-three{left:84%;animation-delay:-4s;animation-duration:10s}
+.garden-pond{position:absolute;z-index:2;right:5%;bottom:13px;width:142px;height:54px;border-radius:50%;background:linear-gradient(180deg,#b7e4e7,#8fcbd4);border:3px solid rgba(255,255,255,.72);box-shadow:inset 0 4px 9px rgba(73,143,160,.16),0 4px 10px rgba(78,130,115,.12);pointer-events:none}
+.pond-lily{position:absolute;left:18px;top:2px;font-size:1.35rem;transform:rotate(-22deg)}
+.pond-flower{position:absolute;left:55px;top:-13px;font-size:1.5rem;filter:drop-shadow(0 3px 3px rgba(91,71,111,.13))}
+.pond-ripple{position:absolute;right:17px;top:18px;width:27px;height:9px;border:1px solid rgba(255,255,255,.7);border-radius:50%;animation:pond-ripple 2.4s ease-out infinite}
+@keyframes firefly-glow{0%,100%{opacity:.2;transform:scale(.7)}50%{opacity:1;transform:scale(1.25)}}
+@keyframes petal-fall{0%{transform:translate3d(0,-15px,0) rotate(0);opacity:0}12%{opacity:.8}85%{opacity:.65}100%{transform:translate3d(34px,350px,0) rotate(260deg);opacity:0}}
+@keyframes pond-ripple{0%{transform:scale(.6);opacity:.8}100%{transform:scale(1.8);opacity:0}}
+@media(max-width:620px){.garden-pond{width:94px;height:39px;right:2%;bottom:8px}.pond-flower{left:39px;top:-11px;font-size:1.2rem}.pond-lily{left:9px;top:-1px;font-size:1.1rem}.garden-ground{padding-right:90px}}
+@media(prefers-reduced-motion:reduce){.garden-firefly,.falling-petal,.pond-ripple{animation:none!important}.falling-petal{display:none}}
