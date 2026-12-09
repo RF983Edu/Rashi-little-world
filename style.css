@@ -260,3 +260,22 @@ h1 { font-size: clamp(2.8rem, 10vw, 4.5rem); line-height: 1.05; margin: 0; color
 @keyframes pond-ripple{0%{transform:scale(.6);opacity:.8}100%{transform:scale(1.8);opacity:0}}
 @media(max-width:620px){.garden-pond{width:94px;height:39px;right:2%;bottom:8px}.pond-flower{left:39px;top:-11px;font-size:1.2rem}.pond-lily{left:9px;top:-1px;font-size:1.1rem}.garden-ground{padding-right:90px}}
 @media(prefers-reduced-motion:reduce){.garden-firefly,.falling-petal,.pond-ripple{animation:none!important}.falling-petal{display:none}}
+
+
+/* Hidden garden treasure chest */
+.treasure-chest-section{max-width:850px;text-align:center;background:linear-gradient(135deg,rgba(255,255,255,.9),rgba(255,242,220,.82))}
+.treasure-chest-section>p{color:#887992;line-height:1.75}
+.treasure-chest-button{display:flex;flex-direction:column;align-items:center;gap:8px;width:min(100%,330px);margin:22px auto 8px;padding:22px 18px;border:1px solid #f0d9ad;border-radius:22px;background:linear-gradient(145deg,#fff8e7,#fcebd4);color:#765b78;box-shadow:0 10px 25px rgba(157,120,82,.12);cursor:pointer;transition:transform .2s,box-shadow .2s}
+.treasure-chest-button:hover{transform:translateY(-4px);box-shadow:0 15px 30px rgba(157,120,82,.17)}
+.treasure-chest-button:focus-visible{outline:3px solid #a783c4;outline-offset:4px}
+.chest-art{font-size:3.3rem;line-height:1.2;transition:transform .25s}
+.treasure-chest-button[aria-expanded="true"] .chest-art{transform:rotate(-8deg) scale(1.08)}
+.treasure-chest-button strong{font-family:"Playfair Display",serif;font-size:1.12rem}
+.treasure-chest-button small{color:#9a8496;font-size:.78rem}
+.treasure-contents{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px;margin:22px 0 8px;animation:rise .35s ease both}
+.treasure-contents[hidden]{display:none}
+.treasure-note{padding:20px 16px;border:1px solid rgba(255,255,255,.95);border-radius:19px;background:rgba(255,255,255,.78)}
+.treasure-note>span{font-size:1.8rem}.treasure-note h3{margin:9px 0;color:#70577f;font-size:1.08rem}.treasure-note p{margin:0;color:#897b91;font-size:.84rem;line-height:1.7}
+.treasure-unlocked{min-height:25px;margin:14px 0 0;color:#a66d9b;font-family:"Playfair Display",serif}
+@media(max-width:620px){.treasure-contents{grid-template-columns:1fr}.treasure-note{padding:17px}}
+@media(prefers-reduced-motion:reduce){.treasure-contents{animation:none}.treasure-chest-button,.chest-art{transition:none}}
