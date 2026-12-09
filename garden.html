@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f8e9f7">
+  <meta name="description" content="A tiny interactive garden full of flowers and happy little surprises.">
+  <title>Rashi's Secret Garden ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="garden-page">
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="site-header">
+    <a class="brand" href="index.html">♡ Rashi's Little World</a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a><a href="notes.html">Little Notes</a><a href="nicknames.html">Nicknames</a><a href="photos.html">Photo Corner</a><a href="games.html">Fun & Games</a><a href="garden.html" class="active">Secret Garden</a><a href="music.html">Music</a>
+    </nav>
+  </header>
+  <main class="page-main">
+    <header class="page-hero garden-hero">
+      <span class="hero-kicker">A LITTLE PLACE TO WANDER</span>
+      <h1>Rashi's <em>Secret Garden</em></h1>
+      <p>A quiet little garden where every flower has a happy thought tucked inside. 🌷</p>
+    </header>
+
+    <section class="garden-intro page-panel">
+      <div class="garden-sun">☀️</div>
+      <div><span class="section-kicker">WELCOME, GARDEN EXPLORER</span><h2>Pick a flower and see what it has to say</h2><p>Tap the flowers to help the garden bloom. Each one holds a different little surprise.</p></div>
+    </section>
+
+    <section class="secret-garden" aria-label="Interactive flower garden">
+      <div class="garden-sky"><span class="garden-cloud cloud-one">☁️</span><span class="garden-cloud cloud-two">☁️</span><span class="garden-butterfly butterfly-one">🦋</span><span class="garden-butterfly butterfly-two">🦋</span></div>
+      <div class="garden-flower-bed">
+        <button class="garden-flower flower-pink" data-flower="0" aria-label="Open the pink flower"><span class="flower-head">🌷</span><span class="flower-name">Kindness</span></button>
+        <button class="garden-flower flower-purple" data-flower="1" aria-label="Open the purple flower"><span class="flower-head">🌸</span><span class="flower-name">Giggles</span></button>
+        <button class="garden-flower flower-yellow" data-flower="2" aria-label="Open the yellow flower"><span class="flower-head">🌼</span><span class="flower-name">Sunshine</span></button>
+        <button class="garden-flower flower-blue" data-flower="3" aria-label="Open the blue flower"><span class="flower-head">🪻</span><span class="flower-name">Courage</span></button>
+        <button class="garden-flower flower-peach" data-flower="4" aria-label="Open the peach flower"><span class="flower-head">🌺</span><span class="flower-name">Surprise</span></button>
+      </div>
+      <div class="garden-ground"><span>🌱</span><span>🍀</span><span>🌿</span><span>🍃</span><span>🌱</span><span>🍀</span><span>🌿</span></div>
+    </section>
+
+    <section class="garden-discovery page-panel">
+      <div class="discovery-icon" id="discoveryIcon" aria-hidden="true">🦋</div>
+      <span class="section-kicker" id="discoveryLabel">A LITTLE GARDEN NOTE</span>
+      <h2 id="discoveryTitle">The garden is waiting...</h2>
+      <p id="discoveryMessage" aria-live="polite">Choose any flower above to uncover its surprise. You can visit every flower!</p>
+      <div class="garden-progress"><div class="garden-progress-track"><span id="gardenProgressBar"></span></div><strong id="gardenProgressText">0 of 5 flowers discovered</strong></div>
+      <button class="button button-quiet" id="gardenReset" type="button">Let the flowers bloom again ↻</button>
+    </section>
+
+    <section class="garden-footer-note"><span>🌼</span><p>Little things can make a day brighter. Take your time and enjoy the garden.</p><span>🦋</span></section>
+    <footer class="footer"><div class="footer-heart">♡</div><p>Thanks for visiting this little garden.</p><strong>From your bestie ❤️</strong><small>Made with care, just for you.</small></footer>
+  </main>
+  <script src="garden.js"></script>
+  <script src="pages.js"></script>
+</body>
+</html>
