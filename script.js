@@ -165,8 +165,13 @@ speakDailyButton.addEventListener("click", () => {
   window.speechSynthesis.cancel();
   const textToRead = dailyMessage.textContent + (dailyStory.hidden ? "" : " " + dailyStory.textContent);
   const utterance = new SpeechSynthesisUtterance(textToRead);
-  utterance.rate = 0.92;
-  utterance.pitch = 1.04;
+  utterance.rate = 0.84;
+  utterance.pitch = 1.16;
+  utterance.volume = 0.78;
+  const voices = window.speechSynthesis.getVoices();
+  const gentleVoice = voices.find(voice => /female|samantha|zira|aria|jenny|susan/i.test(voice.name))
+    || voices.find(voice => /^en(-|_)/i.test(voice.lang));
+  if (gentleVoice) utterance.voice = gentleVoice;
   window.speechSynthesis.speak(utterance);
 });
 function dailyFootnoteFallback() {
@@ -230,3 +235,51 @@ sunnyRoamer.addEventListener("animationiteration", () => {
   sunnyDog.title = sunnyMovementMessages[sunnyMessageIndex];
   sunnyMessageIndex = (sunnyMessageIndex + 1) % sunnyMovementMessages.length;
 });
+
+
+// Sunny stays parked by the page and only takes a little stroll after an interaction.
+function inviteSunnyToWalk() {
+  if (!sunnyRoamer || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  sunnyRoamer.classList.remove("walking");
+  void sunnyRoamer.offsetWidth;
+  sunnyRoamer.classList.add("walking");
+  window.setTimeout(() => sunnyRoamer.classList.remove("walking"), 1300);
+}
+document.addEventListener("click", event => {
+  if (event.target.closest("button, .song-card")) inviteSunnyToWalk();
+});
+
+// A three-step, replayable treasure hunt with a new hidden path each round.
+let treasureRound = 0;
+let treasureFound = 0;
+let treasureTarget = Math.floor(Math.random() * 3);
+const treasureResult = document.getElementById("treasureResult");
+const treasureProgress = document.getElementById("treasureProgress");
+const treasurePaths = document.querySelectorAll(".path-button");
+function resetTreasureTrail() {
+  treasureRound = 0;
+  treasureFound = 0;
+  treasureTarget = Math.floor(Math.random() * 3);
+  treasureResult.textContent = "Sunny is ready. Pick your first path!";
+  treasureProgress.textContent = "Clues: 0 / 3";
+  treasurePaths.forEach(button => { button.disabled = false; button.textContent = ["🌸","⭐","🌙"][Number(button.dataset.path)]; });
+}
+treasurePaths.forEach(button => button.addEventListener("click", () => {
+  if (treasureRound >= 3) return;
+  const pick = Number(button.dataset.path);
+  if (pick === treasureTarget) {
+    treasureFound++;
+    treasureResult.textContent = ["You found a tiny paw-print! Sunny is proud of you. 🐾","Another clue! The treasure trail is glowing. ✨","You found the last clue — Sunny's treasure box is yours! 🎁"][treasureRound];
+    button.textContent = "🐾";
+  } else {
+    treasureResult.textContent = ["Not this path — Sunny spotted something sparkling nearby!","Almost! Try another little adventure next round.","A tiny detour! The trail continues. 🌷"][treasureRound];
+  }
+  treasureRound++;
+  treasureProgress.textContent = "Clues: " + treasureFound + " / 3";
+  treasureTarget = Math.floor(Math.random() * 3);
+  if (treasureRound === 3) {
+    treasureResult.textContent = "Trail complete! You found " + treasureFound + " of 3 paw-prints. " + (treasureFound === 3 ? "Perfect treasure hunter! 🏆" : "Sunny says: let's try again! 🐶");
+    treasurePaths.forEach(item => item.disabled = true);
+  }
+}));
+document.getElementById("treasureReset").addEventListener("click", resetTreasureTrail);
